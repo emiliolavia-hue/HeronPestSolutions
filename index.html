@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heron Pest Solutions: Build a Professional, Unstoppable Pest Control Business</title>
+    <meta name="description" content="A tailored proposal for Heron Pest Solutions showing how BigChange helps launch and scale a professional, automated pest control business from day one.">
+    <meta name="author" content="Emilio Lavia, BigChange">
+    <style>
+        :root {
+            --bc-energy-blue: #0072CE;
+            --bc-navy: #0A2240;
+            --bc-green: #28E289;
+            --bc-orange: #FF6B00;
+            --bc-light-grey: #F4F4F4;
+            --bc-charcoal: #282922;
+            --bc-white: #FFFFFF;
+            --spacing-1: 0.25rem;
+            --spacing-2: 0.5rem;
+            --spacing-4: 1rem;
+            --spacing-6: 1.5rem;
+            --spacing-8: 2rem;
+            --spacing-12: 3rem;
+            --spacing-16: 4rem;
+            --border-radius: 0.75rem;
+            --box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+            --transition-speed: 0.3s;
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bc-white);
+            color: var(--bc-charcoal);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing-6); }
+        section { padding: var(--spacing-16) 0; }
+        h1, h2, h3, h4 { color: var(--bc-navy); line-height: 1.2; margin-bottom: var(--spacing-4); }
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        a { color: var(--bc-energy-blue); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .section-title { text-align: center; margin-bottom: var(--spacing-12); }
+        .section-title .icon { color: var(--bc-energy-blue); width: 48px; height: 48px; margin: 0 auto var(--spacing-4); }
+        
+        #hero { background-color: var(--bc-navy); color: var(--bc-white); padding: var(--spacing-16) 0; text-align: center; }
+        #hero h1, #hero p { color: var(--bc-white); }
+        #hero h1 { font-size: 3rem; }
+        #hero .subhead { font-size: 1.25rem; max-width: 800px; margin: var(--spacing-4) auto var(--spacing-8); opacity: 0.9; }
+        
+        .cta-buttons { display: flex; justify-content: center; gap: var(--spacing-4); flex-wrap: wrap; margin-bottom: var(--spacing-8); }
+        .btn { display: inline-block; padding: 0.8rem 1.8rem; border-radius: var(--border-radius); font-weight: 700; text-decoration: none; transition: all var(--transition-speed); border: 2px solid transparent; cursor: pointer; font-size: 1rem; }
+        .btn-primary { background-color: var(--bc-energy-blue); color: var(--bc-white); }
+        .btn-primary:hover { background-color: #005bb5; text-decoration: none; }
+        .btn-secondary { background-color: transparent; color: var(--bc-white); border-color: var(--bc-white); }
+        .btn-secondary:hover { background-color: var(--bc-white); color: var(--bc-navy); text-decoration: none; }
+        
+        /* Video Embed Styles */
+        .video-container { max-width: 800px; margin: 0 auto; }
+        .video-responsive { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: var(--border-radius); box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 4px solid #1a365d; }
+        .video-responsive iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
+
+        .infographic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--spacing-12); align-items: start; }
+        .state-card { background-color: var(--bc-light-grey); padding: var(--spacing-8); border-radius: var(--border-radius); }
+        .state-card h3 { display: flex; align-items: center; gap: var(--spacing-4); }
+        .state-card ul { list-style: none; margin-top: var(--spacing-6); }
+        .state-card li { padding-left: 2rem; position: relative; margin-bottom: var(--spacing-4); }
+        .state-card li::before { content: ''; position: absolute; left: 0; top: 5px; width: 20px; height: 20px; border-radius: 50%; }
+        .state-card.current li::before { background-color: var(--bc-orange); }
+        .state-card.future li::before { background-color: var(--bc-green); }
+        
+        .meetings-grid { display: grid; grid-template-columns: 1fr; gap: var(--spacing-8); max-width: 800px; margin: 0 auto; }
+        .meeting-card { background-color: var(--bc-white); border: 1px solid #e5e7eb; border-radius: var(--border-radius); padding: var(--spacing-6); }
+        .meeting-card h3 { font-size: 1.5rem; margin-bottom: var(--spacing-4); color: var(--bc-navy); }
+        .meeting-card ul { margin-left: var(--spacing-4); margin-bottom: var(--spacing-6); }
+        .meeting-card li { margin-bottom: var(--spacing-4); font-size: 1.05rem; line-height: 1.5; }
+        
+        .meddic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--spacing-6); }
+        .meddic-card { background-color: var(--bc-light-grey); padding: var(--spacing-6); border-radius: var(--border-radius); }
+        .meddic-card h4 { color: var(--bc-energy-blue); font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px; display: flex; align-items: center; gap: var(--spacing-2); margin-bottom: var(--spacing-4); }
+        .meddic-card h4 .icon { width: 24px; height: 24px; }
+        .meddic-card p { font-size: 1rem; margin-bottom: var(--spacing-4); }
+        .meddic-card ul { list-style-position: inside; padding-left: var(--spacing-2); font-size: 1rem; }
+        .meddic-card li { margin-bottom: var(--spacing-2); }
+        
+        #next-steps { background-color: var(--bc-navy); color: var(--bc-white); padding: var(--spacing-12) 0 var(--spacing-16); text-align: center; }
+        .next-steps-card { background-color: var(--bc-white); color: var(--bc-charcoal); border-radius: var(--border-radius); padding: var(--spacing-8); max-width: 800px; margin: 0 auto; box-shadow: 0 10px 25px rgba(0,0,0,0.3); border-top: 6px solid var(--bc-energy-blue); text-align: left; }
+        .next-steps-card h3 { color: var(--bc-navy); font-size: 1.8rem; margin-bottom: var(--spacing-4); text-align: center; }
+        .next-steps-card p { font-size: 1.1rem; margin-bottom: var(--spacing-4); }
+        
+        footer { background-color: var(--bc-navy); color: var(--bc-light-grey); padding: var(--spacing-8) 0; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.1); }
+        
+        @media (max-width: 1024px) { .infographic-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 768px) { 
+            h1 { font-size: 2rem; } 
+            #hero h1 { font-size: 2.5rem; } 
+            section { padding: var(--spacing-12) 0; } 
+        }
+    </style>
+</head>
+<body>
+<main>
+
+<!-- HERO & VIDEO -->
+<section id="hero">
+    <div class="container">
+        <div style="display:flex;justify-content:center;align-items:center;margin-bottom:2rem;">
+            <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange Logo" style="height:54px;">
+        </div>
+        <h1>Heron Pest Solutions:<br>Launch Professional, Scale Unstoppable</h1>
+        <p class="subhead">Get the enterprise-grade automation, customer management, and native Xero integration required to separate Heron from the one-man bands—right from day one.</p>
+        
+        <div class="cta-buttons">
+            <a href="#business-case" class="btn btn-primary">The Business Case</a>
+            <a href="#next-steps" class="btn btn-secondary">View Next Steps</a>
+        </div>
+
+        <div class="video-container">
+            <div class="video-responsive">
+                <iframe 
+                    src="https://copilot.clari.com/guest/sharedCall/69aebe621ada0c4a2a4d1f1a?callId=67f81de7-c7d8-472e-8949-ce8f6d5257d1&callTitle=BigChange%20Demonstration%20for%20Royal%20Pest%20Solutions%E2%80%8B" 
+                    webkitallowfullscreen 
+                    mozallowfullscreen 
+                    allowfullscreen 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </iframe>
+            </div>
+            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Review our initial platform demonstration at your convenience.</p>
+        </div>
+    </div>
+</section>
+
+<!-- THE STRATEGIC VISION -->
+<section id="meetings-recap" style="background-color:var(--bc-light-grey);">
+    <div class="container">
+        <div class="section-title">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
+            <h2>Aligning on the Vision</h2>
+            <p>Building a Pest Control Business That Means Business.</p>
+        </div>
+        <div class="meetings-grid">
+            <div class="meeting-card">
+                <p style="margin-top:0.5rem; font-size: 1.1rem;">You are launching Heron Pest Solutions from the ground up—combining deep, hands-on pest control expertise with a 30-year track record of scaling businesses and driving operational excellence. The mandate is clear: absolute professionalism, complete compliance, and a system that punches well above its weight immediately.</p>
+                
+                <h3 style="margin-top: 2rem; font-size: 1.2rem;">Core Launch Objectives:</h3>
+                <ul style="margin-top:1rem;">
+                    <li><strong>Commanding a Professional Image:</strong> The market gap is obvious. National companies overcharge, while sole traders cut corners. Heron will own the middle market by being highly professional, fully compliant, and delivering undeniable value.</li>
+                    <li><strong>Automation is Non-Negotiable:</strong> Having successfully eliminated paper inefficiencies in a previous 28-person operation, built-in system discipline must be the foundation of Heron from day one.</li>
+                    <li><strong>Day-One Financial Control:</strong> Operations and finance cannot be siloed. Field service processes must natively sync with Xero to eliminate double-entry and protect early-stage cash flow.</li>
+                    <li><strong>Subcontractor Standardisation:</strong> Scaling requires subcontractors. They must operate under Heron’s brand, Heron's compliance standards, and Heron's workflows—with zero visibility of third-party branding to the end client.</li>
+                    <li><strong>Strategic Scalability over Short-Term Cost:</strong> The priority is securing the right infrastructure today to avoid the massive operational disruption and cost of migrating systems later.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CURRENT vs FUTURE -->
+<section id="current-future">
+    <div class="container">
+        <div class="section-title">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.898 20.562L16.25 22.5l-.648-1.938a2.25 2.25 0 01-1.473-1.473L12 18.75l1.938-.648a2.25 2.25 0 011.473-1.473L16.25 15l.648 1.938a2.25 2.25 0 011.473 1.473L20.25 18.75l-1.938.648a2.25 2.25 0 01-1.473 1.473z" />
+            </svg>
+            <h2>The Operational Shift</h2>
+            <p>Moving from a standing start to a fully integrated, automated pest control operation.</p>
+        </div>
+        <div class="infographic-grid">
+            <div class="state-card current">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF6B00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:10px;flex-shrink:0;">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    The Risk of Manual Launch
+                </h3>
+                <ul>
+                    <li><strong>Administrative Bottlenecks:</strong> Manual quotes, job cards, and invoices drain the time needed to actively hunt and win new commercial business.</li>
+                    <li><strong>Subcontractor Blindspots:</strong> Without a central system, managing subcontractor compliance, branded outputs, and audit trails becomes a logistical nightmare.</li>
+                    <li><strong>Disconnected Finances:</strong> Running Xero independently creates duplicate work, delays cash collection, and limits real-time financial visibility.</li>
+                    <li><strong>Lack of Client Self-Service:</strong> Commercial clients (Facilities Management, Housing) expect portals. Failing to offer one risks looking like an amateur operation.</li>
+                </ul>
+            </div>
+            <div class="state-card future">
+                <h3>
+                    <img src="https://i.postimg.cc/d00Kvcbm/Big-Change-Logo1.png" alt="BigChange Logo" style="height:40px;">
+                    Powered by BigChange
+                </h3>
+                <ul>
+                    <li><strong>Enterprise Presence Immediately:</strong> White-labelled booking portals, automated comms, and branded job cards ensure Heron presents as an industry leader from the first quote.</li>
+                    <li><strong>Native Xero Integration:</strong> Jobs flow effortlessly into Xero. Zero double-entry means faster invoicing and absolute clarity on cash flow.</li>
+                    <li><strong>Ironclad Subcontractor Control:</strong> Subcontractors operate exclusively through the BigChange app via Heron's specific risk assessments and worksheets.</li>
+                    <li><strong>Automated Revenue Protection:</strong> BigChange automatically triggers payment reminders with embedded payment links, securing revenue without manual chasing.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BUSINESS CASE -->
+<section id="business-case">
+    <div class="container">
+        <div class="section-title">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <h2>The Business Case for Heron</h2>
+            <p>Why establishing the right infrastructure today is your most profitable early investment.</p>
+        </div>
+        <div class="meddic-grid">
+            <div class="meddic-card">
+                <h4>
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0020.25 18V5.75A2.25 2.25 0 0018 3.5H6A2.25 2.25 0 003.75 5.75v12.5A2.25 2.25 0 006 20.25z" />
+                    </svg>
+                    Accelerate Commercial Wins
+                </h4>
+                <p><strong>The Commercial Portal:</strong> Facilities managers and large commercial accounts expect friction-free, self-service portals to log jobs, access historical surveys, and pull invoices. BigChange delivers this out-of-the-box, giving you a competitive edge in tenders.</p>
+                <p><strong>Instant On-Site Quoting:</strong> Build, price, and issue quotes digitally before leaving the premises. Speed to quote directly correlates to higher win rates.</p>
+            </div>
+            <div class="meddic-card">
+                <h4>
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" />
+                    </svg>
+                    Protect Early Cash Flow
+                </h4>
+                <p><strong>Frictionless Invoicing:</strong> Completion on the mobile app instantly triggers an invoice. The gap between service delivery and billing is eliminated.</p>
+                <p><strong>Relentless Cash Collection:</strong> Overdue accounts are chased automatically based on your customized schedule. Keep cash moving into the business without wasting executive hours chasing payments.</p>
+            </div>
+            <div class="meddic-card">
+                <h4>
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Bulletproof Compliance
+                </h4>
+                <ul>
+                    <li><strong>Enforced Workflows:</strong> Field staff and subcontractors cannot progress a job without completing mandatory, digital risk assessments.</li>
+                    <li><strong>Live Client Tracking:</strong> Deliver an "Amazon-like" experience. Send automated tracking links so clients know precisely when operatives will arrive.</li>
+                    <li><strong>Subcontractor Network:</strong> Seamlessly scale your footprint across the North West, North Wales, and beyond by plugging verified subcontractors directly into your digital workflow.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SUCCESS METRICS -->
+<section id="metrics-framework" style="background-color:var(--bc-white);padding-top:0;">
+    <div class="container">
+        <div class="section-title">
+            <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z" />
+            </svg>
+            <h2>Measuring Success</h2>
+            <p>The KPIs we will use to ensure BigChange is driving value.</p>
+        </div>
+        <div class="meddic-grid" style="grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));">
+            <div class="meddic-card">
+                <h4>
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12.75l9-9m0 0l-9 9m9-9v10.5m-9-5.25h10.5" />
+                    </svg>
+                    Operational Velocity
+                </h4>
+                <ul>
+                    <li><strong>100% Paperless Execution:</strong> Every survey, RAMS, and sign-off is born digital and stays digital.</li>
+                    <li><strong>Route Density:</strong> Intelligent scheduling minimises windshield time, maximizing the volume of profitable jobs executed daily.</li>
+                    <li><strong>Device Agnostic:</strong> Rapid deployment to your team or subbies, whether they operate on iOS or Android.</li>
+                </ul>
+            </div>
+            <div class="meddic-card">
+                <h4>
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 4.5v15m6-15v15m-10.875 0h15.75c.621 0 1.125-.504 1.125-1.125V5.625c0-.621-.504-1.125-1.125-1.125H4.125C3.504 4.5 3 5.004 3 5.625v12.75c0 .621.504 1.125 1.125 1.125z" />
+                    </svg>
+                    Financial Precision
+                </h4>
+                <ul>
+                    <li><strong>Days Sales Outstanding (DSO):</strong> Radically shrink the time between job execution and cash hitting the bank through immediate, automated invoicing.</li>
+                    <li><strong>True Cost-to-Serve:</strong> Cross-reference vehicle tracking with job data to ensure regional expansion remains strictly profitable.</li>
+                    <li><strong>Elastic Scaling:</strong> Subcontractors operate on a £1-per-job model—your software overhead only scales when your revenue does.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEXT STEPS -->
+<section id="next-steps">
+    <div class="container">
+        <div class="next-steps-card">
+            <h3>The Path Forward</h3>
+            <p>Thank you for a highly productive alignment session. It is completely clear what needs to be built, and BigChange is designed precisely for this kind of aggressive, professional launch.</p>
+            <p>To keep momentum, here is our mutual action plan:</p>
+            <ul style="margin: 1.5rem 0 2rem 2rem; font-size: 1.1rem; line-height: 1.8;">
+                <li><strong>Phase 1 (Heron):</strong> Finalise core business setup (website, domain emails, banking) and activate your Xero instance.</li>
+                <li><strong>Phase 2 (Heron):</strong> Evaluate alternative platforms against the criteria we discussed. Bring any feature or pricing questions back to us, and we will address them directly.</li>
+                <li><strong>Phase 3 (BigChange):</strong> We will reconnect the week of the <strong>23rd</strong> to finalise a competitive pricing structure tailored for a start-up trajectory—including waiving the Xero integration cost to ensure an accessible entry point.</li>
+            </ul>
+            <p style="margin-bottom:0; font-weight: 500;">Should any questions arise in the interim, please reach out directly. We look forward to partnering on the launch of Heron Pest Solutions.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container" style="text-align:center;">
+        <h3 style="color:var(--bc-light-grey);margin-bottom:1rem;">Scale the right way, from day one.</h3>
+        <p style="font-size:1.1rem;margin-bottom:1.5rem;">Implement the right system now, and never worry about migrating or rebuilding later.</p>
+        <p style="opacity:0.7;">Prepared exclusively for Gary Povall and Heron Pest Solutions.</p>
+        <p style="opacity:0.7;margin-top:1rem;">&copy; 2026 BigChange. All rights reserved.</p>
+    </div>
+</footer>
+
+</main>
+</body>
+</html>
